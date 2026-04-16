@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quick Apply</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="hero" style="background-image: url('{{ url_for('static', filename='bg.jpg') }}')">
+
+  <div class="overlay">
+    <h1>Apply Now</h1>
+  </div>
+
+</div>
+
+<div class="form-box">
+
+  {% if success %}
+    <p class="success">Application submitted!</p>
+  {% endif %}
+
+  <form method="POST" enctype="multipart/form-data">
+
+    <input name="name" placeholder="Full Name" required>
+    <input name="email" placeholder="Email" required>
+    <input name="phone" placeholder="Phone" required>
+    <input name="country" placeholder="Country" required>
+    <input name="state" placeholder="State" required>
+    <input name="age" placeholder="Age" required>
+
+    <select name="gender">
+      <option>Male</option>
+      <option>Female</option>
+    </select>
+
+    <select name="work_status">
+      <option>Student</option>
+      <option>Employed</option>
+    </select>
+
+    <input name="education" placeholder="Education">
+    <input name="skills" placeholder="Skills">
+
+    <textarea name="reason" placeholder="Reason"></textarea>
+    <textarea name="achievement" placeholder="Achievements"></textarea>
+    <textarea name="experience" placeholder="Experience"></textarea>
+
+    <input type="file" name="cv" required>
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+</div>
+
+</body>
+</html>

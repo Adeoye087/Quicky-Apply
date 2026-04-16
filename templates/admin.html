@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Applications</h1>
+
+<a href="/logout">Logout</a>
+
+<table border="1">
+<tr>
+  <th>Name</th>
+  <th>Email</th>
+  <th>Country</th>
+</tr>
+
+{% for row in data %}
+<tr>
+  <td>{{ row[1] }}</td>
+  <td>{{ row[2] }}</td>
+  <td>{{ row[4] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>
