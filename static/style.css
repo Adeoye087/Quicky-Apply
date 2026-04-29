@@ -1,39 +1,75 @@
 body {
-  margin: 0;
-  font-family: Arial;
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    /* 🔥 WORKING BACKGROUND IMAGE */
+    background-image: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
 }
 
-.hero {
-  height: 60vh;
-  background-size: cover;
-}
-
+/* Dark overlay so form is readable */
 .overlay {
-  color: white;
-  text-align: center;
-  padding-top: 100px;
+    background: rgba(0, 0, 0, 0.5);
+    min-height: 100vh;
+    padding: 20px;
 }
 
+/* Title */
+.content {
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Form box */
 .form-box {
-  width: 400px;
-  margin: 20px auto;
-  padding: 20px;
-  background: #f5f5f5;
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
+/* Inputs */
 input, select, textarea {
-  width: 100%;
-  margin: 10px 0;
-  padding: 10px;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
 }
 
+textarea {
+    resize: vertical;
+}
+
+/* Button */
 button {
-  background: orange;
-  color: white;
-  padding: 10px;
-  border: none;
+    width: 100%;
+    padding: 10px;
+    background: orange;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background 0.3s ease;
 }
 
+button:hover {
+    background: darkorange;
+}
+
+/* Success message */
 .success {
-  color: green;
+    color: green;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
 }
