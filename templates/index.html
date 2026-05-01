@@ -7,7 +7,6 @@
 
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
-
 <body>
 
 <div class="overlay">
@@ -24,33 +23,36 @@
 
         <form method="POST" enctype="multipart/form-data">
 
-            <input name="name" placeholder="Full Name" required>
-            <input name="email" placeholder="Email" required>
-            <input name="phone" placeholder="Phone" required>
-            <input name="country" placeholder="Country" required>
-            <input name="state" placeholder="State" required>
-            <input name="age" placeholder="Age" required>
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="tel" name="phone" placeholder="Phone" required>
+            <input type="text" name="country" placeholder="Country" required>
+            <input type="text" name="state" placeholder="State" required>
+            <input type="number" name="age" placeholder="Age" required>
 
-            <select name="gender">
-                <option>Male</option>
-                <option>Female</option>
+            <select name="gender" required>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
             </select>
 
-            <select name="work_status">
-                <option>Student</option>
-                <option>Employed</option>
+            <select name="work_status" required>
+                <option value="">Select Work Status</option>
+                <option value="Student">Student</option>
+                <option value="Employed">Employed</option>
             </select>
 
-            <input name="education" placeholder="Education">
-            <input name="skills" placeholder="Skills">
+            <input type="text" name="education" placeholder="Education">
+            <input type="text" name="skills" placeholder="Skills">
 
-            <textarea name="reason" placeholder="Reason"></textarea>
-            <textarea name="achievement" placeholder="Achievements"></textarea>
-            <textarea name="experience" placeholder="Experience"></textarea>
+            <textarea name="reason" placeholder="Why do you want to apply?"></textarea>
+            <textarea name="achievement" placeholder="Key achievements"></textarea>
+            <textarea name="experience" placeholder="Relevant experience"></textarea>
 
-            <input type="file" name="cv" required>
+            <label for="cv">Upload CV (required):</label>
+            <input type="file" name="cv" id="cv" required accept=".pdf,.doc,.docx">
 
-            <button type="submit">Submit</button>
+            <button type="submit">Submit Application</button>
 
         </form>
 

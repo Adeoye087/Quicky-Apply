@@ -1,5 +1,37 @@
 <!DOCTYPE html>
 <html>
+<head>
+    <meta charset="UTF-8">
+    <title>Applications</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #ff6600;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
 <body>
 
 <h1>Applications</h1>
@@ -7,21 +39,20 @@
 <a href="/logout">Logout</a>
 
 <table border="1">
-<tr>
-  <th>Name</th>
-  <th>Email</th>
-  <th>Country</th>
-</tr>
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Country</th>
+    </tr>
 
-{% for row in data %}
-<tr>
-  <td>{{ row[1] }}</td>
-  <td>{{ row[2] }}</td>
-  <td>{{ row[4] }}</td>
-</tr>
-{% endfor %}
+    {% for row in data %}
+    <tr>
+        <td>{{ row[1] }}</td>
+        <td>{{ row[2] }}</td>
+        <td>{{ row[4] }}</td>
+    </tr>
+    {% endfor %}
 
 </table>
 
 </body>
-</html>
